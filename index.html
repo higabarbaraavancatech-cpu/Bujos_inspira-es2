@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bujos Inspirações</title>
+    <!-- Tailwind CSS para estilização fluida e limpa -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome para os ícones das redes sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Lora', serif;
+        }
+
+        /* Animação para o título */
+        .wave-text span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateX(20px);
+            animation: waveEnterExit 6s ease-in-out infinite;
+        }
+
+        @keyframes waveEnterExit {
+            0%, 10% {
+                opacity: 0;
+                transform: translateX(20px) translateY(0);
+            }
+            20% {
+                opacity: 1;
+                transform: translateX(0) translateY(-10px);
+            }
+            30% {
+                opacity: 1;
+                transform: translateX(0) translateY(10px);
+            }
+            40%, 60% {
+                opacity: 1;
+                transform: translateX(0) translateY(0);
+            }
+            70% {
+                opacity: 1;
+                transform: translateX(0) translateY(-10px);
+            }
+            80% {
+                opacity: 1;
+                transform: translateX(0) translateY(10px);
+            }
+            90%, 100% {
+                opacity: 0;
+                transform: translateX(20px) translateY(0);
+            }
+        }
+
+        /* Efeito de onda suave para os ícones do rodapé */
+        .social-icon {
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
+        .social-icon:hover {
+            animation: iconWave 0.6s ease-in-out forwards;
+        }
+
+        @keyframes iconWave {
+            0% { transform: translateY(0); }
+            30% { transform: translateY(-6px); }
+            60% { transform: translateY(3px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-[#FBF8F3] text-[#4A3E3D] antialiased">
+
+    <!-- INÍCIO DO COMPONENTE VLIBRAS -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+    <!-- FIM DO COMPONENTE VLIBRAS -->
+
+    <!-- Topo / Cabeçalho Aconchegante -->
+    <header class="w-full flex flex-col items-center pt-20 pb-16 px-4 bg-gradient-to-b from-[#F3ECE0] to-[#FBF8F3]">
+        <div class="text-xs tracking-[0.2em] uppercase text-[#A08472] font-medium mb-4">
+            Um cantinho para pausar e criar
+        </div>
+        
+        <!-- Título Centralizado com Animação -->
+        <h1 class="text-4xl md:text-6xl font-serif text-[#5C4636] text-center tracking-wide italic font-medium wave-text">
+            <span>B</span><span>u</span><span>j</span><span>o</span><span>s</span> <span>I</span><span>n</span><span>s</span><span>p</span><span>i</span><span>r</span><span>a</span><span>ç</span><span>õ</span><span>e</span><span>s</span>
+        </h1>
+        
+        <p class="text-center text-stone-500 font-light max-w-md mx-auto mt-6 text-sm md:text-base leading-relaxed">
+            Pegue uma xícara de café ou chá, puxe uma cadeira e encontre ideias calmas para organizar a sua rotina com afeto.
+        </p>
+        
+        <div class="w-12 h-[1px] bg-[#D4C3B3] mt-8"></div>
+    </header>
+
+    <!-- Área de Conteúdo / Feed do Blog -->
+    <main class="max-w-4xl mx-auto px-6 pb-12">
+        
+        <!-- Pensamento do Dia (Destaque Minimalista) -->
+        <div class="bg-[#F5EFE6] rounded-2xl p-6 md:p-8 text-center my-8 border border-[#EBE2D5]">
+            <span class="text-xs text-[#A08472] font-semibold uppercase tracking-wider">Acolhimento</span>
+            <p class="font-serif italic text-lg text-[#5C4636] mt-2 max-w-xl mx-auto">
+                "O bullet journal não serve para te deixar ocupado, serve para te lembrar de viver com intenção."
+            </p>
+        </div>
+
+        <!-- Grade de Inspirações/Artigos -->
+        <div class="space-y-20 pt-10">
+            
+            <!-- Post 1 -->
+            <article class="group">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="aspect-[4/3] bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                        <img src="./img/img1.jpg" alt="Registro matinal com luz do sol" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="space-y-3">
+                        <span class="text-xs text-[#A08472] font-medium tracking-wide">Rotina Matinal</span>
+                        <h2 class="text-2xl font-serif text-[#5C4636] group-hover:text-[#A08472] transition-colors">
+                            Como começar o dia escrevendo páginas matinais
+                        </h2>
+                        <p class="text-sm text-stone-500 font-light leading-relaxed">
+                            Cinco minutos antes de olhar o celular. Só você, seus pensamentos e o papel em branco. Descubra como essa prática limpa a mente.
+                        </p>
+                        <a href="#" class="inline-block pt-2 text-xs font-medium text-[#5C4636] underline underline-offset-4 decoration-[#D4C3B3] hover:text-[#A08472]">
+                            Continuar lendo o diário
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 2 -->
+            <article class="group">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="space-y-3 md:order-1 order-2">
+                        <span class="text-xs text-[#A08472] font-medium tracking-wide">Ideias de Layout</span>
+                        <h2 class="text-2xl font-serif text-[#5C4636] group-hover:text-[#A08472] transition-colors">
+                            Rastreadores de humor sutis para o outono
+                        </h2>
+                        <p class="text-sm text-stone-500 font-light leading-relaxed">
+                            Ideias minimalistas usando apenas lápis de cor e tons pastéis para acompanhar seu bem-estar, sem cobranças ou pressa.
+                        </p>
+                        <a href="#" class="inline-block pt-2 text-xs font-medium text-[#5C4636] underline underline-offset-4 decoration-[#D4C3B3] hover:text-[#A08472]">
+                            Ver inspirações visuais
+                        </a>
+                    </div>
+                    <div class="aspect-[4/3] bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm md:order-2 order-1">
+                        <img src="./img/img2.jpg" alt="Grade pontilhada e paleta outonal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                </div>
+            </article>
+
+            <!-- Post 3 -->
+            <article class="group">
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div class="aspect-[4/3] bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                        <img src="./img/img3.jpg" alt="Detalhes em colagem de papel texturizado" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="space-y-3">
+                        <span class="text-xs text-[#A08472] font-medium tracking-wide">Minimalismo</span>
+                        <h2 class="text-2xl font-serif text-[#5C4636] group-hover:text-[#A08472] transition-colors">
+                            A beleza das páginas imperfeitas
+                        </h2>
+                        <p class="text-sm text-stone-500 font-light leading-relaxed">
+                            Errou uma linha? Rasurou um dia? Mostramos como a estética do "Wabi-Sabi" e os pequenos erros dão personalidade e vida ao seu caderno.
+                        </p>
+                        <a href="#" class="inline-block pt-2 text-xs font-medium text-[#5C4636] underline underline-offset-4 decoration-[#D4C3B3] hover:text-[#A08472]">
+                            Apreciar a imperfeição
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Nova Seção: Galeria de Cards com Efeito de Zoom -->
+    <section class="max-w-4xl mx-auto px-6 pb-24">
+        <div class="w-full h-[1px] bg-[#EBE2D5] mb-16"></div>
+        
+        <h2 class="text-xl font-serif text-[#5C4636] italic mb-8 text-center md:text-left">Cantinhos de Inspiração rápida</h2>
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-square bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                    <img src="./img/img4.jpg" alt="Inspiração de Bullet Journal 1" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
+                </div>
+                <p class="text-xs mt-3 text-stone-500 font-light text-center group-hover:text-[#A08472] transition-colors">Lettering Suave</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-square bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                    <img src="./img/img5.jpg" alt="Inspiração de Bullet Journal 2" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
+                </div>
+                <p class="text-xs mt-3 text-stone-500 font-light text-center group-hover:text-[#A08472] transition-colors">Organização Semanal</p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-square bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                    <img src="./img/img6.jpg" alt="Inspiração de Bullet Journal 3" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
+                </div>
+                <p class="text-xs mt-3 text-stone-500 font-light text-center group-hover:text-[#A08472] transition-colors">Acessórios Clássicos</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-square bg-[#EBE2D5] rounded-2xl overflow-hidden shadow-sm">
+                    <img src="./img/img7.jpg" alt="Inspiração de Bullet Journal 4" class="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110">
+                </div>
+                <p class="text-xs mt-3 text-stone-500 font-light text-center group-hover:text-[#A08472] transition-colors">Detalhes em Aquarela</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Leve, Afetuoso e Conectado -->
+    <footer class="border-t border-[#EBE2D5] bg-[#F5EFE6] py-12 text-center text-xs text-[#A08472] font-light">
+        <div class="max-w-md mx-auto space-y-6 px-4">
+            <p class="font-serif italic text-sm text-[#5C4636]">Feito com carinho para mentes criativas.</p>
+            
+            <!-- Links de Redes Sociais com Efeito Wave -->
+            <div class="flex justify-center space-x-6 text-xl text-[#5C4636]">
+                <a href="#" aria-label="Instagram" class="social-icon hover:text-[#A08472]">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="TikTok" class="social-icon hover:text-[#A08472]">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="#" aria-label="Facebook" class="social-icon hover:text-[#A08472]">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+            </div>
+
+            <p>&copy; 2026 Bujos Inspirações por Barbara Higa. Sinta-se em casa para voltar sempre.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Adiciona delays para cada letra na animação de onda do título
+        document.querySelectorAll('.wave-text span').forEach((span, index) => {
+            span.style.animationDelay = `${index * 0.1}s`;
+        });
+    </script>
+
+</body>
+</html>
